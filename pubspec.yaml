@@ -1,0 +1,30 @@
+name: vision_iq
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Updated SDK version for compatibility with current dependencies
+
+dependencies:
+  flutter:
+    sdk: flutter
+  riverpod: ^2.6.1
+  image_picker: ^1.2.0
+  # video_thumbnail: ^0.5.6  # This dependency is commented out due to a known issue with NDK. It can be uncommented once the issue is resolved.
+  http: ^1.5.0
+  flutter_riverpod: ^2.6.1
+  get: ^4.7.2
+  permission_handler: ^12.0.1
+  video_thumbnail: ^0.5.6
+  google_generative_ai: ^0.4.7
+  path_provider: ^2.1.1
+  share_plus: ^7.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
